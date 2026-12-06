@@ -1,8 +1,5 @@
 # SellCraft AI ⚡
 
-> **Zero-Cloud E-Commerce Listing Studio & Profit Optimizer for Side Hustlers**  
-> *Built for the [Hacktoberfest Open-Source AI Challenge Week 2: Side Hustle](https://dev.to/challenges/hacktoberfest-week2-2026-10-12).*
-
 ---
 
 ## 🌟 The Problem & The Side Hustle Opportunity
